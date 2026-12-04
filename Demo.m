@@ -20,7 +20,7 @@ colors=hsv(p);
 for i=1 %using feature 1
     for j=2 %using feature 2
         figure()
-        for l=1:n
+        for l=1:size(X,1)
             hold on
             plot(X(l,i),X(l,j),'.','color', colors(resulting_label(l),:),'MarkerSize',20);
         end
